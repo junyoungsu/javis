@@ -1,0 +1,39 @@
+{
+  "identity": {
+    "background": {
+      "value": "교회 엘리트 출신",
+      "updated": "2026-05-08"
+    },
+    "name": {
+      "value": "Yeonsu",
+      "updated": "2026-05-08"
+    }
+  },
+  "preferences": {
+    "voice_recognition": {
+      "value": "configured to recognize only my voice",
+      "updated": "2026-05-08"
+    },
+    "language_optimization": {
+      "value": "Korean",
+      "updated": "2026-05-08"
+    }
+  },
+  "projects": {},
+  "relationships": {},
+  "wishes": {},
+  "notes": {
+    "family_event": {
+      "value": "작은 정사",
+      "updated": "2026-05-08"
+    },
+    "teacher_training_schedule": {
+      "value": "Goes to teacher training after lecture on Fridays",
+      "updated": "2026-05-08"
+    },
+    "siwi_wednesday_plan": {
+      "value": "Siwi likes everything planned for Wednesday",
+      "updated": "2026-05-08"
+    }
+  }
+}
